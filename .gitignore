@@ -1,0 +1,6 @@
+# Profiler outputs: they describe your storage account, review before sharing
+azure_tables_profile*/
+*_[0-9]*T[0-9]*.zip
+*.zip
+__pycache__/
+.venv/
